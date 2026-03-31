@@ -1,10 +1,6 @@
 <h1 align="center">Abdul Moiz Khan</h1>
 <h3 align="center">CS Student at FAST-NUCES Lahore &nbsp;|&nbsp; Aspiring Software Engineer &nbsp;|&nbsp; AI/ML Enthusiast</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=moiz918&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
 ---
 
 ## About Me
@@ -62,9 +58,10 @@ I am a 6th-semester Computer Science student at **FAST-NUCES, Lahore** with hand
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=moiz918&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moiz918&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=moiz918&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moiz918&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages" />
 </p>
 
 ---
