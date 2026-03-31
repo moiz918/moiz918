@@ -1,25 +1,24 @@
-<h1 align="center">Hi, I'm Abdul Moiz Khan 👋</h1>
-<h3 align="center">CS Student at FAST-NUCES | Aspiring AI Engineer</h3>
+<h1 align="center">Abdul Moiz Khan</h1>
+<h3 align="center">CS Student at FAST-NUCES Lahore &nbsp;|&nbsp; Aspiring Software Engineer &nbsp;|&nbsp; AI/ML Enthusiast</h3>
 
 <p align="center">
-  <a href="https://github.com/moiz918">
-    <img src="https://komarev.com/ghpvc/?username=moiz918&label=Profile%20views&color=0e75b6&style=flat" alt="moiz918" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=moiz918&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+## About Me
 
-- 🎓 6th Semester CS Student at **FAST-NUCES, Lahore**
-- 💡 Passionate about **AI, full-stack development, and systems programming**
-- 🛠️ I build everything from low-level Assembly games to full-stack web & mobile apps
-- 🚀 Currently exploring **AI/ML** and modern web technologies
-- 📫 Reach me at: **moiz918** on GitHub
+I am a 6th-semester Computer Science student at **FAST-NUCES, Lahore** with hands-on experience across the full software development stack — from low-level systems programming in C++ and x86 Assembly to modern full-stack web and mobile applications.
+
+- Currently exploring **AI/ML** and building production-grade web applications
+- Strong foundation in **data structures, algorithms, and OOP**
+- Experience with **React, Next.js, Node.js, Flutter, and Firebase**
+- Roll No: **23L-0527** &nbsp;|&nbsp; Section: BCS-6A
 
 ---
 
-### 🔧 Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -47,22 +46,31 @@
 
 ---
 
-### 📌 Featured Projects
+## Featured Projects
 
-| Project | Description | Tech |
+| Project | Description | Tech Stack |
 |---|---|---|
-| [🎬 FreakMax](https://github.com/moiz918/freakmax) | Full-stack cinema booking system with admin dashboard | React, Node.js, SQL Server |
-| [🏅 Sportify](https://github.com/moiz918/Sportify) | Sports social mobile app with Firebase backend | Flutter, Node.js, Firebase |
-| [🃏 Solitaire-Game](https://github.com/moiz918/Solitaire-Game) | Console Solitaire using custom linked lists & stacks | C++ |
-| [🖊️ Child-Tablet](https://github.com/moiz918/Child-Tablet) | Logo-style graphical drawing tablet | C++, SFML |
-| [🗂️ Complaint-Management-System](https://github.com/moiz918/Complaint-Management-System) | Complaint system using AVL Trees & Hash Maps | C++ |
-| [🏢 Ventures92](https://github.com/moiz918/Ventures92) | Real estate portfolio portal | Next.js, React, Tailwind |
+| FreakMax | Full-stack cinema booking system with real-time seat selection, payment processing, and an admin dashboard | React, Node.js, Express, SQL Server |
+| Sportify | Cross-platform sports social mobile app with user authentication and community features | Flutter, Node.js, Firebase |
+| Ventures92 | Client-facing real estate portfolio portal with SSR, dynamic routing, and responsive design | Next.js, React, Tailwind CSS |
+| Solitaire Game | Console Klondike Solitaire built from scratch using custom linked lists, iterators, and stacks — no STL | C++ |
+| Child Tablet | Logo-style graphical drawing application with real-time command input, pen tools, and save/load | C++, SFML |
+| Complaint Management System | Dual implementation of a complaint system using AVL Trees and Hash Maps with performance comparison | C++ |
 
 ---
 
-### 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=moiz918&show_icons=true&theme=tokyonight" alt="moiz918 stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moiz918&layout=compact&theme=tokyonight" alt="top langs" />
+  <img src="https://github-readme-stats.vercel.app/api?username=moiz918&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moiz918&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
+
+---
+
+## Get In Touch
+
+- GitHub: moiz918
+- University: FAST-NUCES, Lahore
+- Open to internship opportunities in Software Engineering and AI/ML roles
